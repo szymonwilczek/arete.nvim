@@ -2,6 +2,11 @@
 
 <p align="center">Collection of <i>all</i> <a href="https://github.com/protesilaos">protesilaos</a> GNU Emacs themes ported for Neovim.</p>
 
+> [!WARNING]
+> **Archival Notice:** This repository is archived and is no longer maintained.
+>
+> The plugin and its themes remain usable as-is if you just want the colors. However, I no longer maintain it - mainly because I created my own [au-themes](https://github.com/szymonwilczek/au-themes) and have moved completely to GNU Emacs, and I no longer use Neovim. If you want to maintain it, email me.
+
 <p align="center">
   <img src="assets/showcase.png" />
 </p>
